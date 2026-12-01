@@ -1,6 +1,6 @@
 # Datenschutz — Mika Ferreira
 
-Stand: 2026-09-11 · Datenschutzstufe: **A** (öffentliche Präsenzseite, keine
+Stand: 2026-12-01 · Datenschutzstufe: **A** (öffentliche Präsenzseite, keine
 Besucherkonten, keine Verarbeitung von Besucher-Personendaten im Regelbetrieb)
 
 > Dieses Dokument sammelt den Verarbeitungsstand und offene Punkte. Es ist **keine
@@ -12,6 +12,7 @@ Besucherkonten, keine Verarbeitung von Besucher-Personendaten im Regelbetrieb)
 |---|---|---|---|---|
 | Admin-Konto | Pflege der Neuigkeiten | Benutzername, Passwort-Hash (Betreiber selbst) | berechtigtes Interesse (Betrieb der Seite) | bis Konto gelöscht |
 | Neuigkeiten (News) | redaktionelle Inhalte | Titel/Text/Datum — **kein** Besucherbezug | — | bis Beitrag gelöscht |
+| Datenbank-Sicherung (seit 2026-12-01) | Wiederherstellung nach Datenverlust | Inhalt der Datenbank: Admin-Konto und Neuigkeiten, **kein** Besucherbezug | berechtigtes Interesse | höchstens 7 Stände, bei täglichem Lauf längstens 7 Tage |
 | Server-/Zugriffslogs | Betrieb, Fehlersuche | IP + Request (technisch, kurzlebig) | berechtigtes Interesse | Hoster-Vorgabe, kurz halten |
 | Fehler-Tracking (Sentry) | Stabilität | Fehlerkontext **ohne** PII (`send_default_pii: false`) | berechtigtes Interesse | Sentry-Retention (EU) |
 
