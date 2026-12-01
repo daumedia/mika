@@ -21,7 +21,7 @@ echten Auslöser getestet (2026-09-11).
 | Fehler-Tracking | ✅ Sentry Cloud (EU) aktiv; `SENTRY_DSN` in Coolify; Testereignis + Alarm-Mail bestätigt 2026-09-11 | `config/packages/sentry.yaml` |
 | Health-Endpunkt | ✅ `/health` → `ok` | `src/Controller/HealthController.php` |
 | Uptime-Überwachung | ✅ Uptime Kuma (**separater Server**), `/health` Keyword `ok`, Telegram-Alarm; **DOWN→Alarm→Recovery getestet 2026-09-11** | — |
-| DB-Sicherung | 🔴 **bewusst zurückgestellt** (Betreiber, 2026-09-11) — bis dahin KEINE Sicherung: bei Serververlust sind News-Inhalte + Admin-Konto weg (neu erfassbar, aber verloren) | siehe unten |
+| DB-Sicherung | 🟡 **täglich seit 2026-12-01** (Betreiber; davor seit 2026-09-11 zurückgestellt), 7 Stände, erster Lauf 2026-12-01 erfolgreich — liegt auf demselben Server: bei Serververlust sind News-Inhalte + Admin-Konto weiter weg | siehe unten |
 
 **Live-verifiziert am 2026-09-11** (nach Deploy auf `master`): Security-Header inkl. HSTS
 gesetzt, `X-Powered-By` weg, `/admin`-Redirect nun `https://`, Google-Fonts-Link entfernt,
@@ -48,7 +48,8 @@ Noch sinnvoll (optional): in Uptime Kuma die **Zertifikats-Ablaufwarnung** aktiv
 Coolifys Let's-Encrypt erneuert zwar automatisch, die Warnung ist das Sicherheitsnetz.
 
 ### 3 · Datenbank-Sicherung (Coolify)
-1. Bei der MySQL-Ressource in Coolify **Scheduled Backups** aktivieren, täglich.
+1. ~~Bei der MySQL-Ressource in Coolify **Scheduled Backups** aktivieren, täglich.~~ ✅ erledigt
+   2026-12-01 (täglich, 7 Stände).
 2. Ablageziel außerhalb des Servers wählen (S3-kompatibel), sonst liegt die Sicherung
    auf derselben Maschine wie das Original.
 3. **Wiederherstellung proben:** eine Sicherung in eine leere DB einspielen — eine
