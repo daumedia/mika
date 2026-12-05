@@ -20,7 +20,7 @@ stehen auf `bestand`; Rückerfassung (Spec + Design) läuft je Feature über
 
 ## Stack
 
-Symfony 8.0 (PHP ≥ 8.4) · Doctrine ORM 3 · MySQL 8 (Docker) · Twig · Tailwind CSS v4 ·
+Symfony 8.1 (PHP ≥ 8.4) · Doctrine ORM 3 · MySQL 8 (Docker) · Twig · Tailwind CSS v4 ·
 Stimulus + Turbo (Symfony UX). Stack-Profil: `symfony-doctrine`.
 
 Hinweis: Die Asset-Pipeline ist derzeit **doppelt** aufgesetzt (Webpack Encore *und*

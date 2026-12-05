@@ -14,12 +14,14 @@
 #
 # FrankenPHP fährt im klassischen Request-pro-Prozess-Modell (kein Worker-Mode).
 
-# PHP bewusst auf die Patch-Version gepinnt: 8.4.27 (21.10.2026) schließt die
-# Pre-Auth-RCE CVE-2026-109618/-109619. Mit dem gleitenden Tag `php8.4` hätte
+# PHP bewusst auf die Patch-Version gepinnt: 8.4.28 (19.11.2026) schließt u. a.
+# die RCEs über Sessions (CVE-2026-126714, CVE-2026-115560) und den
+# Zeitzonen-Cache (CVE-2026-129496); 8.4.27 schloss die Pre-Auth-RCE
+# CVE-2026-109618/-109619. Mit dem gleitenden Tag `php8.4` hätte
 # ein Build mit gecachtem Basisimage still die alte, verwundbare Version
 # behalten — ein neuer Tag-Name erzwingt den frischen Pull. Bei jedem PHP-
 # Sicherheitsrelease hier hochziehen.
-ARG PHP_VERSION=8.4.27
+ARG PHP_VERSION=8.4.28
 ARG FRANKENPHP_VERSION=1
 ARG NODE_VERSION=24
 
