@@ -7,6 +7,13 @@
 
 ### Fixed
 
+- **Sicherheitsupdate (Wartung Januar 2027):** Symfony 8.1.12/8.1.13 → 8.1.16, Twig 3.31.1 → 3.32.1,
+  `symfony/ux-turbo` und `symfony/stimulus-bundle` 2.33 → 2.36 (ux-turbo jetzt selbst mit Advisories),
+  email-validator 4.0.7. `composer audit` vorher 58 Advisories (1 kritisch: CVE-2026-149647,
+  PSR-7-Bridge), nachher keine. PHP im Image 8.4.28 → 8.4.29, damit FrankenPHP 1.14.
+  npm per `npm audit fix` ohne `--force`; der Rest braucht Encore 7 (nur Bauwerkzeuge).
+  Kein Test musste angepasst werden.
+
 - **Sicherheitsupdate (Wartung Dezember 2026):** Symfony 8.0.7 → 8.1 (Komponenten 8.1.12
   bzw. 8.1.13), Twig 3.24.0 → 3.31.1. `composer audit` vorher 74 Advisories in 20 Paketen
   (darunter 1 kritische, 14 hohe laut Dependabot), nachher keine. Symfony 8.0 bekommt seit
