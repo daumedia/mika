@@ -21,7 +21,8 @@
 # ein Build mit gecachtem Basisimage still die alte, verwundbare Version
 # behalten — ein neuer Tag-Name erzwingt den frischen Pull. Bei jedem PHP-
 # Sicherheitsrelease hier hochziehen.
-ARG PHP_VERSION=8.4.28
+# 2027-01-02 auf 8.4.29 (Sicherheitsversion vom 17.12.2026).
+ARG PHP_VERSION=8.4.29
 ARG FRANKENPHP_VERSION=1
 ARG NODE_VERSION=24
 
